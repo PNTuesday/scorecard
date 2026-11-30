@@ -1,7 +1,7 @@
 ﻿{
-  "roundid": "HBYYMC",
+  "roundid": "X1MXMC",
   "group": "F",
-  "date": "2026-11-24",
+  "date": "2026-12-01",
   "course": "The Neck",
   "players": [
     {
@@ -11,21 +11,21 @@
       "tee": "Why"
     },
     {
-      "playerid": "P0046",
-      "displayname": "Ken O.",
-      "hcp": 10,
+      "playerid": "P0055",
+      "displayname": "Jim S.",
+      "hcp": 9,
       "tee": "Why"
     },
     {
-      "playerid": "P0041",
-      "displayname": "John M.",
+      "playerid": "P0031",
+      "displayname": "Bob J.",
       "hcp": 9,
       "tee": "Bhy"
     },
     {
-      "playerid": "P0059",
-      "displayname": "William S.",
-      "hcp": 16,
+      "playerid": "P0048",
+      "displayname": "William P.",
+      "hcp": 19,
       "tee": "Green"
     }
   ]

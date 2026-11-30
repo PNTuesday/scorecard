@@ -1,7 +1,7 @@
 ﻿{
-  "roundid": "HBUH02",
-  "group": "D",
-  "date": "2026-11-24",
+  "roundid": "X1BPKN",
+  "group": "A",
+  "date": "2026-12-01",
   "course": "The Neck",
   "players": [
     {
@@ -17,15 +17,15 @@
       "tee": "Bhy"
     },
     {
-      "playerid": "P0013",
-      "displayname": "Kevin C.",
-      "hcp": 11,
+      "playerid": "P0008",
+      "displayname": "Budd B.",
+      "hcp": 14,
       "tee": "Why"
     },
     {
-      "playerid": "P0064",
-      "displayname": "Mike W.",
-      "hcp": 16,
+      "playerid": "P0051",
+      "displayname": "Clark R.",
+      "hcp": 12,
       "tee": "Green"
     }
   ]
