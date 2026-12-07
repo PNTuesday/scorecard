@@ -1,0 +1,32 @@
+﻿{
+  "roundid": "CQZOKN",
+  "group": "A",
+  "date": "2026-12-08",
+  "course": "The Neck",
+  "players": [
+    {
+      "playerid": "P0062",
+      "displayname": "Cliff T.",
+      "hcp": 6,
+      "tee": "Why"
+    },
+    {
+      "playerid": "P0027",
+      "displayname": "Thomas H.",
+      "hcp": 8,
+      "tee": "White"
+    },
+    {
+      "playerid": "P0021",
+      "displayname": "Jim E.",
+      "hcp": 8,
+      "tee": "Why"
+    },
+    {
+      "playerid": "P0008",
+      "displayname": "Budd B.",
+      "hcp": 14,
+      "tee": "Why"
+    }
+  ]
+}

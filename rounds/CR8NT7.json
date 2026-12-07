@@ -1,0 +1,32 @@
+﻿{
+  "roundid": "CR8NT7",
+  "group": "E",
+  "date": "2026-12-08",
+  "course": "The Neck",
+  "players": [
+    {
+      "playerid": "P0036",
+      "displayname": "Jack L.",
+      "hcp": 5,
+      "tee": "Why"
+    },
+    {
+      "playerid": "P0060",
+      "displayname": "Harold S.",
+      "hcp": 8,
+      "tee": "Why"
+    },
+    {
+      "playerid": "P0004",
+      "displayname": "Larry A.",
+      "hcp": 10,
+      "tee": "Bhy"
+    },
+    {
+      "playerid": "P0018",
+      "displayname": "Warren D.",
+      "hcp": 12,
+      "tee": "Green"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+﻿{
+  "roundid": "CR6F02",
+  "group": "D",
+  "date": "2026-12-08",
+  "course": "The Neck",
+  "players": [
+    {
+      "playerid": "P0045",
+      "displayname": "Daniel M.",
+      "hcp": 6,
+      "tee": "White"
+    },
+    {
+      "playerid": "P0058",
+      "displayname": "Lee S.",
+      "hcp": 7,
+      "tee": "Bhy"
+    },
+    {
+      "playerid": "P0041",
+      "displayname": "John M.",
+      "hcp": 9,
+      "tee": "Bhy"
+    },
+    {
+      "playerid": "P0051",
+      "displayname": "Clark R.",
+      "hcp": 12,
+      "tee": "Green"
+    }
+  ]
+}
