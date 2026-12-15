@@ -1,0 +1,32 @@
+﻿{
+  "roundid": "SGWMT7",
+  "group": "E",
+  "date": "2026-12-15",
+  "course": "The Neck",
+  "players": [
+    {
+      "playerid": "P0061",
+      "displayname": "John T.",
+      "hcp": 6,
+      "tee": "Why"
+    },
+    {
+      "playerid": "P0001",
+      "displayname": "Robert A.",
+      "hcp": 9,
+      "tee": "Why"
+    },
+    {
+      "playerid": "P0004",
+      "displayname": "Larry A.",
+      "hcp": 10,
+      "tee": "Bhy"
+    },
+    {
+      "playerid": "P0040",
+      "displayname": "Paul M.",
+      "hcp": 13,
+      "tee": "Why"
+    }
+  ]
+}

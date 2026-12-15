@@ -1,0 +1,32 @@
+﻿{
+  "roundid": "SGUE02",
+  "group": "D",
+  "date": "2026-12-15",
+  "course": "The Neck",
+  "players": [
+    {
+      "playerid": "P9991",
+      "displayname": "Blind A.",
+      "hcp": 5,
+      "tee": "Why"
+    },
+    {
+      "playerid": "P0002",
+      "displayname": "Thomas A.",
+      "hcp": 9,
+      "tee": "Why"
+    },
+    {
+      "playerid": "P0013",
+      "displayname": "Kevin C.",
+      "hcp": 11,
+      "tee": "Why"
+    },
+    {
+      "playerid": "P0018",
+      "displayname": "Warren D.",
+      "hcp": 12,
+      "tee": "Green"
+    }
+  ]
+}

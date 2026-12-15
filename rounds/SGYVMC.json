@@ -1,0 +1,32 @@
+﻿{
+  "roundid": "SGYVMC",
+  "group": "F",
+  "date": "2026-12-15",
+  "course": "The Neck",
+  "players": [
+    {
+      "playerid": "P0036",
+      "displayname": "Jack L.",
+      "hcp": 5,
+      "tee": "Why"
+    },
+    {
+      "playerid": "P0072",
+      "displayname": "Tony Y.",
+      "hcp": 9,
+      "tee": "Why"
+    },
+    {
+      "playerid": "P0055",
+      "displayname": "Jim S.",
+      "hcp": 10,
+      "tee": "Why"
+    },
+    {
+      "playerid": "P0014",
+      "displayname": "Brian C.",
+      "hcp": 18,
+      "tee": "Why"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+﻿{
+  "roundid": "SGNNKN",
+  "group": "A",
+  "date": "2026-12-15",
+  "course": "The Neck",
+  "players": [
+    {
+      "playerid": "P0053",
+      "displayname": "Matthew R.",
+      "hcp": 6,
+      "tee": "Why"
+    },
+    {
+      "playerid": "P0050",
+      "displayname": "Scott P.",
+      "hcp": 8,
+      "tee": "Bhy"
+    },
+    {
+      "playerid": "P0009",
+      "displayname": "Bob B.",
+      "hcp": 11,
+      "tee": "Bhy"
+    },
+    {
+      "playerid": "P9994",
+      "displayname": "Blind D.",
+      "hcp": 16,
+      "tee": "Bhy"
+    }
+  ]
+}
