@@ -1,0 +1,32 @@
+﻿{
+  "roundid": "86MUMC",
+  "group": "F",
+  "date": "2026-12-22",
+  "course": "The Neck",
+  "players": [
+    {
+      "playerid": "P0073",
+      "displayname": "Allen C.",
+      "hcp": 8,
+      "tee": "White"
+    },
+    {
+      "playerid": "P0046",
+      "displayname": "Ken O.",
+      "hcp": 10,
+      "tee": "Why"
+    },
+    {
+      "playerid": "P0038",
+      "displayname": "Jay M.",
+      "hcp": 11,
+      "tee": "Why"
+    },
+    {
+      "playerid": "P0040",
+      "displayname": "Paul M.",
+      "hcp": 13,
+      "tee": "Why"
+    }
+  ]
+}

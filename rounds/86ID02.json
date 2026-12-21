@@ -1,0 +1,32 @@
+﻿{
+  "roundid": "86ID02",
+  "group": "D",
+  "date": "2026-12-22",
+  "course": "The Neck",
+  "players": [
+    {
+      "playerid": "P0045",
+      "displayname": "Daniel M.",
+      "hcp": 6,
+      "tee": "White"
+    },
+    {
+      "playerid": "P0005",
+      "displayname": "Robert A.",
+      "hcp": 7,
+      "tee": "Why"
+    },
+    {
+      "playerid": "P0013",
+      "displayname": "Kevin C.",
+      "hcp": 11,
+      "tee": "Why"
+    },
+    {
+      "playerid": "P0008",
+      "displayname": "Budd B.",
+      "hcp": 14,
+      "tee": "Why"
+    }
+  ]
+}

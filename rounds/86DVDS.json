@@ -1,9 +1,15 @@
 ﻿{
-  "roundid": "SGNNKN",
-  "group": "A",
-  "date": "2026-12-15",
+  "roundid": "86DVDS",
+  "group": "B",
+  "date": "2026-12-22",
   "course": "The Neck",
   "players": [
+    {
+      "playerid": "P0039",
+      "displayname": "Aiden M.",
+      "hcp": -2,
+      "tee": "Blue"
+    },
     {
       "playerid": "P0053",
       "displayname": "Matthew R.",
@@ -11,21 +17,15 @@
       "tee": "Why"
     },
     {
-      "playerid": "P0050",
-      "displayname": "Scott P.",
-      "hcp": 8,
+      "playerid": "P0004",
+      "displayname": "Larry A.",
+      "hcp": 10,
       "tee": "Bhy"
     },
     {
       "playerid": "P0009",
       "displayname": "Bob B.",
       "hcp": 11,
-      "tee": "Bhy"
-    },
-    {
-      "playerid": "P9994",
-      "displayname": "Blind D.",
-      "hcp": 16,
       "tee": "Bhy"
     }
   ]

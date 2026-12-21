@@ -1,14 +1,14 @@
 ﻿{
-  "roundid": "SGPWDS",
-  "group": "B",
-  "date": "2026-12-15",
+  "roundid": "86G46X",
+  "group": "C",
+  "date": "2026-12-22",
   "course": "The Neck",
   "players": [
     {
-      "playerid": "P0027",
-      "displayname": "Thomas H.",
+      "playerid": "P0060",
+      "displayname": "Harold S.",
       "hcp": 8,
-      "tee": "White"
+      "tee": "Why"
     },
     {
       "playerid": "P0058",
@@ -23,10 +23,10 @@
       "tee": "Bhy"
     },
     {
-      "playerid": "P0008",
-      "displayname": "Budd B.",
-      "hcp": 14,
-      "tee": "Why"
+      "playerid": "P0018",
+      "displayname": "Warren D.",
+      "hcp": 12,
+      "tee": "Green"
     }
   ]
 }
