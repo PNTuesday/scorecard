@@ -49,14 +49,54 @@ function ensureConfirmationStyles() {
         .progress-grid .progress-name { text-align: left; font-weight: 700; }
         .progress-grid .progress-header { font-weight: 700; }
         .progress-grid .progress-total { font-weight: 700; }
-        .player-score-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; line-height: 1; }
-        .player-score-row .player-name { margin: 0; padding: 0; font-size: 1.08rem; line-height: 1; font-weight: 700; }
-        .player-score-row .score-selector { margin: 0; flex: 0 0 auto; }
-        .compact-player-card .player-details { margin: 0; padding: 0; line-height: 1; }
+        .compact-player-card {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            padding-top: 7px;
+            padding-bottom: 7px;
+        }
+        .player-info-column {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 3px;
+            min-width: 0;
+            flex: 1 1 auto;
+        }
+        .player-info-column .player-name {
+            margin: 0;
+            padding: 0;
+            font-size: 1.08rem;
+            font-weight: 700;
+            line-height: 1.1;
+        }
+        .player-info-column .player-details {
+            margin: 0;
+            padding: 0;
+            line-height: 1.15;
+        }
+        .player-info-column .out-toggle {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            margin: 0;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: #991b1b;
+            line-height: 1.1;
+            white-space: nowrap;
+        }
+        .player-info-column .out-toggle input { margin: 0; }
+        .compact-player-card .score-selector {
+            flex: 0 0 auto;
+            margin: 0;
+            display: flex;
+            align-items: center;
+        }
         .player-name-out { color: #991b1b; }
-        .player-details-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-        .out-toggle { font-size: 0.78rem; font-weight: 700; color: #991b1b; white-space: nowrap; }
-        .out-toggle input { margin-right: 4px; }
         .player-out-card { background: #f3f4f6; }
         .withdrawn-row td { text-align: left; font-family: inherit; font-size: 1rem; font-weight: 700; }
         .progress-actions { margin-top: 8px; }
@@ -995,10 +1035,22 @@ function render() {
 
             html += `
                 <div class="score-card compact-player-card ${isOut ? "player-out-card" : ""}">
-                    <div class="player-score-row">
+                    <div class="player-info-column">
                         <div class="player-name ${isOut ? "player-name-out" : ""}">
                             ${escapeHtml(player.displayname)}${isOut ? " (OUT)" : ""}
                         </div>
+                        <div class="player-details">
+                            ${escapeHtml(player.tee)} Tee |
+                            HCP ${escapeHtml(player.hcp)}
+                        </div>
+                        <label class="out-toggle">
+                            <input type="checkbox"
+                                onchange="setPlayerOut(${playerIndex}, this.checked)"
+                                ${isOut ? "checked" : ""}
+                                ${submitted ? "disabled" : ""}>
+                            OUT
+                        </label>
+                    </div>
                         <div class="score-selector">
                             <button
                                 class="arrow-btn"
@@ -1020,20 +1072,6 @@ function render() {
                                 ▶
                             </button>
                         </div>
-                    </div>
-                    <div class="player-details-row">
-                        <div class="player-details">
-                            ${escapeHtml(player.tee)} Tee |
-                            HCP ${escapeHtml(player.hcp)}
-                        </div>
-                        <label class="out-toggle">
-                            <input type="checkbox"
-                                onchange="setPlayerOut(${playerIndex}, this.checked)"
-                                ${isOut ? "checked" : ""}
-                                ${submitted ? "disabled" : ""}>
-                            OUT
-                        </label>
-                    </div>
                 </div>
             `;
         }
