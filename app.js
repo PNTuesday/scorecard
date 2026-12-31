@@ -49,6 +49,11 @@ function ensureConfirmationStyles() {
         .progress-grid .progress-name { text-align: left; font-weight: 700; }
         .progress-grid .progress-header { font-weight: 700; }
         .progress-grid .progress-total { font-weight: 700; }
+        .hole-action-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 1fr); gap: 6px; align-items: stretch; margin-top: 10px; }
+        .hole-action-row button { min-width: 0; min-height: 48px; border: none; border-radius: 10px; padding: 7px 4px; font-weight: 700; }
+        .hole-nav-arrow { font-size: 1.35rem; background: #e5e7eb; color: #111827; }
+        .hole-nav-arrow:disabled { color: #9ca3af; }
+        .hole-main-action { color: white; font-size: clamp(0.72rem, 2.8vw, 0.95rem); line-height: 1.12; overflow-wrap: break-word; }
         .compact-player-card {
             display: flex;
             align-items: center;
@@ -333,6 +338,7 @@ function setPlayerOut(playerIndex, makeOut) {
             render();
             return;
         }
+        // Preserve the complete scoring state before replacing withdrawn holes with zeros.
         withdrawalBackup[playerId] = {
             scores: [...scores[playerId]],
             confirmed: [...confirmed[playerId]]
@@ -350,20 +356,24 @@ function setPlayerOut(playerIndex, makeOut) {
             render();
             return;
         }
+        const backup = withdrawalBackup[playerId];
+        if (!backup || !Array.isArray(backup.scores) || backup.scores.length !== 18 ||
+            !Array.isArray(backup.confirmed) || backup.confirmed.length !== 18) {
+            window.alert("The original scores could not be found. The player remains OUT to prevent losing scoring data.");
+            render();
+            return;
+        }
+        scores[playerId] = [...backup.scores];
+        confirmed[playerId] = [...backup.confirmed];
         withdrawn[playerId] = false;
         withdrawalMode[playerId] = "";
-
-        for (let index = 0; index < 18; index++) {
-            if (savedHoles[index]) {
-                confirmed[playerId][index] = true;
-            }
-        }
+        delete withdrawalBackup[playerId];
     }
 
-    if (savedHoles[currentHole - 1]) {
-        refreshHoleDirtyState(currentHole - 1);
-    } else {
-        dirtyHoles[currentHole - 1] = true;
+    // Recheck every saved hole, not just the current one. If an OUT hole was
+    // saved with zeros, restoring the original score requires a new save.
+    for (let index = 0; index < 18; index++) {
+        if (savedHoles[index]) refreshHoleDirtyState(index);
     }
     verified = false;
     submissionMessage = "";
@@ -417,8 +427,8 @@ function getSaveButtonText() {
     if (isCurrentHoleSaved()) return "Saved";
 
     return currentHole < courseData.holes.length
-        ? "Save Hole & Go to Next"
-        : "Save Hole 18";
+        ? "Save & Next"
+        : "Save";
 }
 
 function hasPendingSave() {
@@ -948,32 +958,11 @@ function render() {
 
 </div>
 
-                <div class="nav-buttons">
-
-                    <button
+                <div class="hole-action-row">
+                    <button class="hole-nav-arrow" aria-label="Previous Hole" title="Previous Hole"
                         onclick="previousHole()"
-                        ${
-                            currentHole === 1 || !canNavigateAway()
-                                ? "disabled"
-                                : ""
-                        }>
-                        Previous Hole
-                    </button>
-
-                    <button
-                        onclick="nextHole()"
-                        ${
-                            currentHole ===
-                            courseData.holes.length || !canNavigateAway()
-                                ? "disabled"
-                                : ""
-                        }>
-                        Next Hole
-                    </button>
-
-                </div>
-
-                <button
+                        ${currentHole === 1 || !canNavigateAway() ? "disabled" : ""}>◀</button>
+                    <button class="hole-main-action"
                     onclick="${verified ? 'submitScores()' : 'saveCurrentHole()'}"
                     ${submitted
                         ? "disabled"
@@ -986,11 +975,6 @@ function render() {
                                     : "disabled"
                               )}
                     style="
-                        width: 100%;
-                        margin-top: 10px;
-                        padding: 12px;
-                        border: none;
-                        border-radius: 10px;
                         background: ${submitted
                             ? "#064e3b"
                             : verified
@@ -1001,16 +985,17 @@ function render() {
                                         ? "#065f46"
                                         : "#9ca3af"
                                   )};
-                        color: white;
-                        font-size: 1rem;
-                        font-weight: bold;
                     ">
                    ${submitted
                         ? "Scores Submitted"
                         : verified
                             ? (submitting ? "Submitting..." : "Submit Verified Scores")
                             : getSaveButtonText()}
-                </button>
+                    </button>
+                    <button class="hole-nav-arrow" aria-label="Next Hole" title="Next Hole"
+                        onclick="nextHole()"
+                        ${currentHole === courseData.holes.length || !canNavigateAway() ? "disabled" : ""}>▶</button>
+                </div>
             </div>
     `;
 
